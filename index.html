@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portafolio creativo construido con Bootstrap" />
+    <title>Studio Burger | Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    
+      
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">STUDIO<span class="text-warning">.</span>BURGER</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-lg-4 text-uppercase">
+            <li class="nav-item"><a class="nav-link" href="#portafolio">Portafolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="inicio" class="hero d-flex align-items-center text-white">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 hero-copy">
+            <p class="eyebrow text-uppercase mb-4">Diseño · Código · Ideas frescas</p>
+            <h1 class="display-1 fw-bold text-uppercase mb-4">Hacemos que las ideas sepan bien.</h1>
+            <p class="lead mb-4">Soy Alex, diseñador y desarrollador web. Creo experiencias digitales con personalidad, ritmo y un toque extra de sabor.</p>
+            <a class="btn btn-main me-2" href="#portafolio">Ver proyectos <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline-light" href="#contacto">Hablemos</a>
+          </div>
+          <div class="col-lg-5 hero-art d-none d-lg-block" aria-hidden="true">
+            <img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/avatar.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="portafolio" class="portfolio py-5">
+        <div class="container py-5">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
+            <div><p class="eyebrow text-uppercase text-danger mb-2">Una selección de trabajos</p><h2 class="section-title fw-bold mb-0">Portafolio</h2></div>
+            <p class="mb-0 text-secondary">Seis proyectos, muchas formas de<br class="d-none d-md-block" /> convertir lo simple en memorable.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/cabin.png" class="w-100" alt="Proyecto de marca Cabin" /><div class="p-3"><span class="small text-secondary">Branding</span><h3 class="h5 mb-0">Cabin — identidad</h3></div></article></div>
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/cake.png" class="w-100" alt="Proyecto de empaque Cake" /><div class="p-3"><span class="small text-secondary">Packaging</span><h3 class="h5 mb-0">Cake — empaque</h3></div></article></div>
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/circus.png" class="w-100" alt="Proyecto Circus" /><div class="p-3"><span class="small text-secondary">Dirección de arte</span><h3 class="h5 mb-0">Circus — campaña</h3></div></article></div>
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/game.png" class="w-100" alt="Proyecto Game" /><div class="p-3"><span class="small text-secondary">Ilustración</span><h3 class="h5 mb-0">Game — universo visual</h3></div></article></div>
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/safe.png" class="w-100" alt="Proyecto Safe" /><div class="p-3"><span class="small text-secondary">Producto digital</span><h3 class="h5 mb-0">Safe — experiencia web</h3></div></article></div>
+            <div class="col-sm-6 col-lg-4"><article class="portfolio-card"><img src="https://alexxabr-19.github.io/Riwi/proyectos-Robin/semana-2/bootstrap/img/submarine.png" class="w-100" alt="Proyecto Submarine" /><div class="p-3"><span class="small text-secondary">Web design</span><h3 class="h5 mb-0">Submarine — landing</h3></div></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="about py-5">
+        <div class="container py-5 text-center">
+          <p class="eyebrow text-uppercase mb-2">Conoce el estudio</p>
+          <h2 class="section-title fw-bold mb-4">Sobre mí</h2>
+          <div class="about-copy mx-auto row g-4 text-start text-lg-center">
+            <p class="col-lg-6 mb-0">Me gusta trabajar donde el diseño y la tecnología se encuentran. Cada proyecto comienza con una buena conversación y termina con algo útil, claro y bonito.</p>
+            <p class="col-lg-6 mb-0">Desde una identidad visual hasta una página completa, convierto conceptos en sistemas que las personas disfrutan usar y recordar.</p>
+          </div>
+          <a class="btn btn-dark rounded-pill mt-5 px-4 py-3" href="#contacto">Descargar mi CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact py-5">
+        <div class="container py-5">
+          <div class="text-center mb-5"><p class="eyebrow text-uppercase text-danger mb-2">¿Tienes un proyecto?</p><h2 class="section-title fw-bold">Hablemos</h2></div>
+          <form class="mx-auto" style="max-width: 720px">
+            <div class="row g-4">
+              <div class="col-md-6"><label for="nombre" class="form-label">Nombre completo</label><input id="nombre" class="form-control" type="text" placeholder="Tu nombre" required /></div>
+              <div class="col-md-6"><label for="correo" class="form-label">Correo electrónico</label><input id="correo" class="form-control" type="email" placeholder="tu@correo.com" required /></div>
+              <div class="col-12"><label for="asunto" class="form-label">¿En qué te ayudo?</label><input id="asunto" class="form-control" type="text" placeholder="Cuéntame sobre tu proyecto" /></div>
+              <div class="col-12"><label for="mensaje" class="form-label">Mensaje</label><textarea id="mensaje" class="form-control" rows="4" placeholder="Escribe aquí tus ideas..."></textarea></div>
+              <div class="col-12"><button class="btn btn-main" type="submit">Enviar mensaje <span aria-hidden="true">↗</span></button></div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer pt-5">
+      <div class="container py-4"><div class="row g-4 text-center text-md-start">
+        <div class="col-md-4"><h4 class="h6 text-uppercase">Ubicación</h4><p class="small opacity-75 mb-0">Medellín, Colombia<br />Disponible para trabajar remoto.</p></div>
+        <div class="col-md-4 text-center"><h4 class="h6 text-uppercase">Sígueme</h4><div class="d-flex justify-content-center gap-2"><a class="social-link" href="#" aria-label="Instagram">ig</a><a class="social-link" href="#" aria-label="Behance">be</a><a class="social-link" href="#" aria-label="LinkedIn">in</a></div></div>
+        <div class="col-md-4 text-md-end"><h4 class="h6 text-uppercase">Construido con</h4><p class="small opacity-75 mb-0">Bootstrap, HTML<br />y muchas ganas.</p></div>
+      </div></div>
+      <div class="copyright text-center small py-3">© 2024 Studio Burger · Todos los derechos reservados</div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
